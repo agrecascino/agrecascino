@@ -30,7 +30,7 @@
     </tr>
     <tr>
       <th scope="row">Motorola X Style</th>
-      <td>Lk2nd done! Just gotta get it in the repo.</td>
+      <td>Lk2nd upstream. Need time to port to mainline.</td>
       <td>Quirky bootloader, haven't built up the guts to open it up for uart.</td>
     </tr>
     <tr>
@@ -40,7 +40,7 @@
     </tr>
     <tr>
       <th scope="row">Samsung Galaxy A12</th>
-      <td>Uniloader porting, can't boot linux yet</td>
+      <td>Apparently my uniloader port works and boots linux... For other people?</td>
       <td>MT6765 has no mainline support, though a working group is being formed.</td>
     </tr>
     <tr>
